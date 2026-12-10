@@ -95,7 +95,7 @@ public class CloudBrowserActivity extends AppCompatActivity {
     private void load() {
         List<String> parts = new ArrayList<>(names);
         Collections.reverse(parts);
-        crumb.setText(String.join(" / ", parts));
+        crumb.setText(android.text.TextUtils.join(" / ", parts));
         progress.setVisibility(View.VISIBLE);
         String folder = ids.peek();
         io.execute(() -> {

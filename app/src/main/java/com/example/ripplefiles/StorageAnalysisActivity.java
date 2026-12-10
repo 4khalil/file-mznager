@@ -47,7 +47,7 @@ public class StorageAnalysisActivity extends AppCompatActivity {
                 box.addView(head);
                 TextView sum = new TextView(this);
                 sum.setTypeface(Typeface.MONOSPACE);
-                sum.setText("المجموع  " + FileUtils.humanSize(total));
+                sum.setText("المجموع  " + FileUtils.humanSize(t));
                 sum.setPadding(0, 0, 0, p);
                 box.addView(sum);
 
