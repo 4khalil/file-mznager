@@ -1,0 +1,21 @@
+<resources>
+    <style name="Theme.Ripple" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sl_accent</item>
+        <item name="colorOnPrimary">@color/sl_bg</item>
+        <item name="colorSurface">@color/sl_surface</item>
+        <item name="colorOnSurface">@color/sl_ink</item>
+        <item name="colorOnBackground">@color/sl_ink</item>
+        <item name="android:colorBackground">@color/sl_bg</item>
+        <item name="android:windowBackground">@color/sl_bg</item>
+        <item name="android:statusBarColor">@color/sl_bg</item>
+        <item name="android:navigationBarColor">@color/sl_bg</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowAnimationStyle">@style/Anim.Ripple</item>
+    </style>
+    <style name="Anim.Ripple" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/act_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/act_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/act_back_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/act_back_out</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <color name="sl_bg">#F4EFE6</color>
+    <color name="sl_surface">#FBF8F2</color>
+    <color name="sl_ink">#1B2230</color>
+    <color name="sl_accent">#C8892B</color>
+</resources>

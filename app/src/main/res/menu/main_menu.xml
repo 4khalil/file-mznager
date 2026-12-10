@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_cloud" android:title="التخزين السحابي"/>
+    <item android:id="@+id/action_analysis" android:title="تحليل المساحة"/>
+    <item android:id="@+id/action_settings" android:title="التخصيص"/>
+</menu>

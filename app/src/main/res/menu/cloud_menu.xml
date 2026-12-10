@@ -1,0 +1,4 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_upload" android:title="رفع ملف هنا"/>
+    <item android:id="@+id/action_signout" android:title="تسجيل الخروج"/>
+</menu>
